@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Library Management System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-book-fill"></i> Library System
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="catalog.html">Book Catalog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="register.html">Register</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="issue-return.html">Issue/Return</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="admin.html">Admin</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Admin Dashboard -->
+    <div class="container page-content">
+        <div class="d-flex justify-content-between align-items-center mb-5">
+            <h2 class="display-5 fw-bold"><i class="bi bi-speedometer2"></i> Admin Dashboard</h2>
+            <div>
+                <button class="btn btn-outline-primary me-2"><i class="bi bi-bell"></i> Notifications <span class="badge bg-danger">3</span></button>
+                <button class="btn btn-primary"><i class="bi bi-person-circle"></i> Admin Profile</button>
+            </div>
+        </div>
+        
+        <!-- Dashboard Statistics Cards -->
+        <div class="row g-4 mb-5">
+            <div class="col-md-3 col-sm-6">
+                <div class="card dashboard-card border-primary shadow-sm h-100">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div>
+                                <h6 class="text-muted mb-1">Total Books</h6>
+                                <h2 class="fw-bold mb-0">10,245</h2>
+                            </div>
+                            <div class="stat-icon-box bg-primary bg-opacity-10 text-primary">
+                                <i class="bi bi-book-fill" style="font-size: 2rem;"></i>
+                            </div>
+                        </div>
+                        <small class="text-success"><i class="bi bi-arrow-up"></i> 12% from last month</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="card dashboard-card border-success shadow-sm h-100">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div>
+                                <h6 class="text-muted mb-1">Active Members</h6>
+                                <h2 class="fw-bold mb-0">5,432</h2>
+                            </div>
+                            <div class="stat-icon-box bg-success bg-opacity-10 text-success">
+                                <i class="bi bi-people-fill" style="font-size: 2rem;"></i>
+                            </div>
+                        </div>
+                        <small class="text-success"><i class="bi bi-arrow-up"></i> 8% from last month</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="card dashboard-card border-warning shadow-sm h-100">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div>
+                                <h6 class="text-muted mb-1">Books Issued</h6>
+                                <h2 class="fw-bold mb-0">2,547</h2>
+                            </div>
+                            <div class="stat-icon-box bg-warning bg-opacity-10 text-warning">
+                                <i class="bi bi-bookmark-check-fill" style="font-size: 2rem;"></i>
+                            </div>
+                        </div>
+                        <small class="text-danger"><i class="bi bi-arrow-down"></i> 3% from last month</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="card dashboard-card border-danger shadow-sm h-100">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div>
+                                <h6 class="text-muted mb-1">Overdue Books</h6>
+                                <h2 class="fw-bold mb-0">124</h2>
+                            </div>
+                            <div class="stat-icon-box bg-danger bg-opacity-10 text-danger">
+                                <i class="bi bi-exclamation-triangle-fill" style="font-size: 2rem;"></i>
+                            </div>
+                        </div>
+                        <small class="text-warning"><i class="bi bi-exclamation-circle"></i> Needs attention</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="mb-5">
+            <h4 class="fw-bold mb-4"><i class="bi bi-lightning-fill"></i> Quick Actions</h4>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card shadow-sm h-100 text-center quick-action-card">
+                        <div class="card-body p-4">
+                            <div class="mb-3">
+                                <i class="bi bi-plus-circle-fill text-primary" style="font-size: 4rem;"></i>
+                            </div>
+                            <h5 class="fw-bold mb-2">Add New Book</h5>
+                            <p class="text-muted mb-3">Add new books to the library catalog</p>
+                            <button class="btn btn-primary btn-lg">
+                                <i class="bi bi-plus-lg"></i> Add Book
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card shadow-sm h-100 text-center quick-action-card">
+                        <div class="card-body p-4">
+                            <div class="mb-3">
+                                <i class="bi bi-person-plus-fill text-success" style="font-size: 4rem;"></i>
+                            </div>
+                            <h5 class="fw-bold mb-2">Register Member</h5>
+                            <p class="text-muted mb-3">Add new members to the system</p>
+                            <button class="btn btn-success btn-lg">
+                                <i class="bi bi-plus-lg"></i> Add Member
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card shadow-sm h-100 text-center quick-action-card">
+                        <div class="card-body p-4">
+                            <div class="mb-3">
+                                <i class="bi bi-file-earmark-bar-graph-fill text-warning" style="font-size: 4rem;"></i>
+                            </div>
+                            <h5 class="fw-bold mb-2">Generate Reports</h5>
+                            <p class="text-muted mb-3">View and download detailed analytics</p>
+                            <button class="btn btn-warning btn-lg">
+                                <i class="bi bi-graph-up"></i> View Reports
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="mb-5">
+            <h4 class="fw-bold mb-4"><i class="bi bi-clock-history"></i> Recent Activity</h4>
+            <div class="card shadow-sm">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">Latest System Activities</h5>
+                </div>
+                <div class="list-group list-group-flush">
+                    <div class="list-group-item">
+                        <div class="d-flex justify-content-between align-items-start">
+                            <div>
+                                <i class="bi bi-book text-primary me-2 fs-5"></i>
+                                <strong>New book added:</strong> "Atomic Habits" by James Clear
+                                <br>
+                                <small class="text-muted ms-4">Added to Self-Help category</small>
+                            </div>
+                            <small class="text-muted">2 hours ago</small>
+                        </div>
+                    </div>
+                    
+                    <div class="list-group-item">
+                        <div class="d-flex justify-content-between align-items-start">
+                            <div>
+                                <i class="bi bi-person-check text-success me-2 fs-5"></i>
+                                <strong>New member registered:</strong> Sarah Williams
+                                <br>
+                                <small class="text-muted ms-4">Premium membership - Member ID: M5433</small>
+                            </div>
+                            <small class="text-muted">5 hours ago</small>
+                        </div>
+                    </div>
+                    
+                    <div class="list-group-item">
+                        <div class="d-flex justify-content-between align-items-start">
+                            <div>
+                                <i class="bi bi-exclamation-triangle text-warning me-2 fs-5"></i>
+                                <strong>Overdue notice sent:</strong> Member M045 - "The Great Gatsby"
+                                <br>
+                                <small class="text-muted ms-4">5 days overdue, fine: $2.50</small>
+                            </div>
+                            <small class="text-muted">1 day ago</small>
+                        </div>
+                    </div>
+                    
+                    <div class="list-group-item">
+                        <div class="d-flex justify-content-between align-items-start">
+                            <div>
+                                <i class="bi bi-arrow-repeat text-info me-2 fs-5"></i>
+                                <strong>Book returned:</strong> "1984" by George Orwell
+                                <br>
+                                <small class="text-muted ms-4">Member: John Doe (M001) - Good condition</small>
+                            </div>
+                            <small class="text-muted">1 day ago</small>
+                        </div>
+                    </div>
+                    
+                    <div class="list-group-item">
+                        <div class="d-flex justify-content-between align-items-start">
+                            <div>
+                                <i class="bi bi-box-arrow-up-right text-primary me-2 fs-5"></i>
+                                <strong>Book issued:</strong> "Sapiens" to Member M234
+                                <br>
+                                <small class="text-muted ms-4">Due date: March 2, 2026</small>
+                            </div>
+                            <small class="text-muted">2 days ago</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer text-center">
+                    <a href="#" class="btn btn-link">View All Activities <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- System Overview -->
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0"><i class="bi bi-pie-chart-fill"></i> Popular Categories</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Fiction</span>
+                                <span class="fw-bold">35%</span>
+                            </div>
+                            <div class="progress" style="height: 20px;">
+                                <div class="progress-bar bg-primary" role="progressbar" style="width: 35%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Non-Fiction</span>
+                                <span class="fw-bold">25%</span>
+                            </div>
+                            <div class="progress" style="height: 20px;">
+                                <div class="progress-bar bg-success" role="progressbar" style="width: 25%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Science</span>
+                                <span class="fw-bold">20%</span>
+                            </div>
+                            <div class="progress" style="height: 20px;">
+                                <div class="progress-bar bg-info" role="progressbar" style="width: 20%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="d-flex justify-content-between mb-1">
+                                <span>Other</span>
+                                <span class="fw-bold">20%</span>
+                            </div>
+                            <div class="progress" style="height: 20px;">
+                                <div class="progress-bar bg-warning" role="progressbar" style="width: 20%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-success text-white">
+                        <h5 class="mb-0"><i class="bi bi-trophy-fill"></i> Top Borrowed Books</h5>
+                    </div>
+                    <div class="card-body">
+                        <ol class="list-group list-group-numbered">
+                            <li class="list-group-item d-flex justify-content-between align-items-start">
+                                <div class="ms-2 me-auto">
+                                    <div class="fw-bold">To Kill a Mockingbird</div>
+                                    Harper Lee
+                                </div>
+                                <span class="badge bg-primary rounded-pill">145</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-start">
+                                <div class="ms-2 me-auto">
+                                    <div class="fw-bold">1984</div>
+                                    George Orwell
+                                </div>
+                                <span class="badge bg-primary rounded-pill">132</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-start">
+                                <div class="ms-2 me-auto">
+                                    <div class="fw-bold">Sapiens</div>
+                                    Yuval Noah Harari
+                                </div>
+                                <span class="badge bg-primary rounded-pill">118</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-start">
+                                <div class="ms-2 me-auto">
+                                    <div class="fw-bold">Atomic Habits</div>
+                                    James Clear
+                                </div>
+                                <span class="badge bg-primary rounded-pill">105</span>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-white py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3"><i class="bi bi-book-fill"></i> Library System</h5>
+                    <p class="text-muted">Your gateway to knowledge and learning.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="catalog.html" class="text-muted text-decoration-none"><i class="bi bi-chevron-right"></i> Book Catalog</a></li>
+                        <li class="mb-2"><a href="register.html" class="text-muted text-decoration-none"><i class="bi bi-chevron-right"></i> Register</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-muted text-decoration-none"><i class="bi bi-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3">Contact Info</h5>
+                    <p class="text-muted mb-2"><i class="bi bi-envelope me-2"></i> library@example.com</p>
+                    <p class="text-muted mb-0"><i class="bi bi-telephone me-2"></i> +1 (234) 567-8900</p>
+                </div>
+            </div>
+            <hr class="bg-secondary my-4">
+            <div class="text-center text-muted">
+                <p class="mb-0">&copy; 2026 Library Management System. Reference: <a href="https://www.goodreads.com" target="_blank" class="text-muted">Goodreads.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
